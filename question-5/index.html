@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Supermarket Billing System
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <main class="container">
+
+
+        <!-- Header -->
+
+        <section class="header">
+
+            <div>
+
+                <p class="eyebrow">
+                    Web Technology Assignment · Question 5
+                </p>
+
+                <h1>
+                    Supermarket Billing System
+                </h1>
+
+                <p class="subtitle">
+                    Enter product quantity and unit price
+                    to generate the final bill.
+                </p>
+
+            </div>
+
+
+            <div class="cart-icon">
+                ₹
+            </div>
+
+        </section>
+
+
+        <!-- Billing Card -->
+
+        <section class="card">
+
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="mini-label">
+                        SHOPPING CART
+                    </span>
+
+                    <h2>
+                        Product Details
+                    </h2>
+
+                </div>
+
+                <span class="item-count">
+                    4 Items
+                </span>
+
+            </div>
+
+
+            <!-- Table Header -->
+
+            <div class="bill-row head">
+
+                <span>
+                    Product
+                </span>
+
+                <span>
+                    Quantity
+                </span>
+
+                <span>
+                    Unit Price
+                </span>
+
+            </div>
+
+
+            <!-- Rice -->
+
+            <div class="bill-row">
+
+                <div class="product-name">
+
+                    <span class="product-icon">
+                        R
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Rice
+                        </strong>
+
+                        <small>
+                            Grocery
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <input
+                    id="q1"
+                    type="number"
+                    min="0"
+                    value="1"
+                    aria-label="Rice quantity">
+
+
+                <div class="price-input">
+
+                    <span>₹</span>
+
+                    <input
+                        id="p1"
+                        type="number"
+                        min="0"
+                        value="600"
+                        aria-label="Rice unit price">
+
+                </div>
+
+            </div>
+
+
+            <!-- Milk -->
+
+            <div class="bill-row">
+
+                <div class="product-name">
+
+                    <span class="product-icon">
+                        M
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Milk
+                        </strong>
+
+                        <small>
+                            Dairy
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <input
+                    id="q2"
+                    type="number"
+                    min="0"
+                    value="2"
+                    aria-label="Milk quantity">
+
+
+                <div class="price-input">
+
+                    <span>₹</span>
+
+                    <input
+                        id="p2"
+                        type="number"
+                        min="0"
+                        value="60"
+                        aria-label="Milk unit price">
+
+                </div>
+
+            </div>
+
+
+            <!-- Biscuits -->
+
+            <div class="bill-row">
+
+                <div class="product-name">
+
+                    <span class="product-icon">
+                        B
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Biscuits
+                        </strong>
+
+                        <small>
+                            Snacks
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <input
+                    id="q3"
+                    type="number"
+                    min="0"
+                    value="3"
+                    aria-label="Biscuits quantity">
+
+
+                <div class="price-input">
+
+                    <span>₹</span>
+
+                    <input
+                        id="p3"
+                        type="number"
+                        min="0"
+                        value="50"
+                        aria-label="Biscuits unit price">
+
+                </div>
+
+            </div>
+
+
+            <!-- Cooking Oil -->
+
+            <div class="bill-row">
+
+                <div class="product-name">
+
+                    <span class="product-icon">
+                        O
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Cooking Oil
+                        </strong>
+
+                        <small>
+                            Grocery
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+                <input
+                    id="q4"
+                    type="number"
+                    min="0"
+                    value="2"
+                    aria-label="Cooking Oil quantity">
+
+
+                <div class="price-input">
+
+                    <span>₹</span>
+
+                    <input
+                        id="p4"
+                        type="number"
+                        min="0"
+                        value="180"
+                        aria-label="Cooking Oil unit price">
+
+                </div>
+
+            </div>
+
+
+            <!-- Buttons -->
+
+            <div class="actions">
+
+                <button
+                    onclick="generateBill()">
+
+                    Generate Bill
+                    <span>→</span>
+
+                </button>
+
+
+                <button
+                    class="reset"
+                    onclick="location.reload()">
+
+                    Reset
+
+                </button>
+
+            </div>
+
+
+            <!-- Bill Summary -->
+
+            <div
+                id="bill"
+                class="summary hidden">
+
+
+                <div class="summary-header">
+
+                    <div>
+
+                        <span>
+                            BILL SUMMARY
+                        </span>
+
+                        <h3>
+                            Payment Details
+                        </h3>
+
+                    </div>
+
+                    <div class="check">
+                        ✓
+                    </div>
+
+                </div>
+
+
+                <p>
+
+                    <span>
+                        Total Amount
+                    </span>
+
+                    <strong>
+                        ₹<span id="total">0</span>
+                    </strong>
+
+                </p>
+
+
+                <p>
+
+                    <span>
+                        Discount
+                    </span>
+
+                    <strong class="discount-value">
+                        ₹<span id="discount">0</span>
+                    </strong>
+
+                </p>
+
+
+                <p class="final">
+
+                    <span>
+                        Final Payable Amount
+                    </span>
+
+                    <strong>
+                        ₹<span id="payable">0</span>
+                    </strong>
+
+                </p>
+
+
+            </div>
+
+
+            <div class="message-box">
+
+                <p id="message"></p>
+
+            </div>
+
+
+        </section>
+
+
+        <footer>
+            Web Technology Assignment · Question 5
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
