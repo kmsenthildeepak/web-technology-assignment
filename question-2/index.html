@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Admission Form | KPR Institute of Engineering and Technology</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+
+        <div class="header-content">
+
+            <div class="logo">
+                <span class="logo-icon">🎓</span>
+
+                <div>
+                    <h1>KPR Institute of Engineering and Technology</h1>
+                    <p>Student Admission Portal</p>
+                </div>
+            </div>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#admission">Admission</a>
+                <a href="#campus">Campus</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-text">
+
+                <span class="badge">
+                    🎓 Admissions Open
+                </span>
+
+                <h2>
+                    Begin Your
+                    <span>Academic Journey</span>
+                </h2>
+
+                <p>
+                    Apply for admission and take the first step
+                    towards building a successful future with
+                    quality education and excellent opportunities.
+                </p>
+
+                <a href="#admission" class="hero-button">
+                    Apply Now
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="media/campus.jpg"
+                    alt="University Campus">
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Admission Form Section -->
+    <section class="admission-section" id="admission">
+
+        <div class="section-heading">
+
+            <span>APPLICATION FORM</span>
+
+            <h2>
+                Student Admission Form
+            </h2>
+
+            <p>
+                Please provide the required details to complete
+                your admission application.
+            </p>
+
+        </div>
+
+
+        <form class="admission-form">
+
+            <!-- Personal Information -->
+            <div class="form-card">
+
+                <h3>
+                    👤 Personal Information
+                </h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="firstName">
+                            First Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="firstName"
+                            name="firstName"
+                            placeholder="Enter your first name"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="lastName">
+                            Last Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="lastName"
+                            name="lastName"
+                            placeholder="Enter your last name"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="dob">
+                            Date of Birth
+                        </label>
+
+                        <input
+                            type="date"
+                            id="dob"
+                            name="dob"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>
+                            Gender
+                        </label>
+
+                        <div class="radio-group">
+
+                            <label class="radio-option">
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="male">
+                                Male
+                            </label>
+
+                            <label class="radio-option">
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="female">
+                                Female
+                            </label>
+
+                            <label class="radio-option">
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    value="other">
+                                Other
+                            </label>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Mobile Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="Enter mobile number"
+                            pattern="[0-9]{10}"
+                            required>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Academic Information -->
+            <div class="form-card">
+
+                <h3>
+                    📚 Academic Information
+                </h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="course">
+                            Select Course
+                        </label>
+
+                        <select
+                            id="course"
+                            name="course"
+                            required>
+
+                            <option value="">
+                                -- Select Course --
+                            </option>
+
+                            <option value="cse">
+                                B.E. Computer Science and Engineering
+                            </option>
+
+                            <option value="ece">
+                                B.E. Electronics and Communication Engineering
+                            </option>
+
+                            <option value="eee">
+                                B.E. Electrical and Electronics Engineering
+                            </option>
+
+                            <option value="mech">
+                                B.E. Mechanical Engineering
+                            </option>
+
+                            <option value="it">
+                                B.Tech Information Technology
+                            </option>
+
+                            <option value="aiml">
+                                B.Tech Artificial Intelligence and Machine Learning
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="qualification">
+                            Highest Qualification
+                        </label>
+
+                        <select
+                            id="qualification"
+                            name="qualification"
+                            required>
+
+                            <option value="">
+                                -- Select Qualification --
+                            </option>
+
+                            <option value="12th">
+                                Higher Secondary / 12th
+                            </option>
+
+                            <option value="diploma">
+                                Diploma
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="percentage">
+                            Percentage / CGPA
+                        </label>
+
+                        <input
+                            type="number"
+                            id="percentage"
+                            name="percentage"
+                            placeholder="Enter percentage"
+                            min="0"
+                            max="100"
+                            step="0.01"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="year">
+                            Passing Year
+                        </label>
+
+                        <input
+                            type="number"
+                            id="year"
+                            name="year"
+                            placeholder="Example: 2026"
+                            min="2000"
+                            max="2035"
+                            required>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Address Information -->
+            <div class="form-card">
+
+                <h3>
+                    🏠 Contact & Address
+                </h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group full-width">
+
+                        <label for="address">
+                            Address
+                        </label>
+
+                        <textarea
+                            id="address"
+                            name="address"
+                            rows="4"
+                            placeholder="Enter your complete address"
+                            required></textarea>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="city">
+                            City
+                        </label>
+
+                        <input
+                            type="text"
+                            id="city"
+                            name="city"
+                            placeholder="Enter your city"
+                            required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="state">
+                            State
+                        </label>
+
+                        <select
+                            id="state"
+                            name="state"
+                            required>
+
+                            <option value="">
+                                -- Select State --
+                            </option>
+
+                            <option value="tamilnadu">
+                                Tamil Nadu
+                            </option>
+
+                            <option value="kerala">
+                                Kerala
+                            </option>
+
+                            <option value="karnataka">
+                                Karnataka
+                            </option>
+
+                            <option value="andhrapradesh">
+                                Andhra Pradesh
+                            </option>
+
+                            <option value="telangana">
+                                Telangana
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="pincode">
+                            PIN Code
+                        </label>
+
+                        <input
+                            type="text"
+                            id="pincode"
+                            name="pincode"
+                            placeholder="Enter PIN code"
+                            pattern="[0-9]{6}"
+                            required>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Additional Information -->
+            <div class="form-card">
+
+                <h3>
+                    📄 Additional Information
+                </h3>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="photo">
+                            Upload Photograph
+                        </label>
+
+                        <input
+                            type="file"
+                            id="photo"
+                            name="photo"
+                            accept="image/*">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="document">
+                            Upload Certificate
+                        </label>
+
+                        <input
+                            type="file"
+                            id="document"
+                            name="document"
+                            accept=".pdf,.jpg,.jpeg,.png">
+
+                    </div>
+
+
+                    <div class="form-group full-width">
+
+                        <label for="message">
+                            Why do you want to join our institution?
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            placeholder="Write a short description..."></textarea>
+
+                    </div>
+
+
+                    <div class="form-group full-width">
+
+                        <label class="checkbox-option">
+
+                            <input
+                                type="checkbox"
+                                name="declaration"
+                                required>
+
+                            <span>
+                                I confirm that the information provided
+                                above is true and correct to the best
+                                of my knowledge.
+                            </span>
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Buttons -->
+            <div class="form-actions">
+
+                <button
+                    type="reset"
+                    class="reset-button">
+                    Reset Form
+                </button>
+
+                <button
+                    type="submit"
+                    class="submit-button">
+                    Submit Application
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <!-- Campus Multimedia Section -->
+    <section class="campus-section" id="campus">
+
+        <div class="section-heading">
+
+            <span>EXPLORE OUR CAMPUS</span>
+
+            <h2>
+                Experience Our Learning Environment
+            </h2>
+
+            <p>
+                Discover our campus and get a glimpse of
+                the academic environment provided to students.
+            </p>
+
+        </div>
+
+
+        <div class="media-grid">
+
+            <!-- Campus Image -->
+            <div class="media-card">
+
+                <img
+                    src="media/campus.jpg"
+                    alt="University Campus">
+
+                <div class="media-content">
+
+                    <h3>
+                        🏫 Our Campus
+                    </h3>
+
+                    <p>
+                        A vibrant and welcoming campus that
+                        provides students with an excellent
+                        environment for learning and growth.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Audio and Video -->
+            <div class="media-card">
+
+                <div class="media-content">
+
+                    <h3>
+                        🎓 Student Learning Experience
+                    </h3>
+
+                    <p>
+                        Listen to our educational background
+                        music and watch a glimpse of a university
+                        lecture environment.
+                    </p>
+
+
+                    <!-- Audio -->
+                    <div class="media-item">
+
+                        <h4>
+                            🎧 Educational Background Music
+                        </h4>
+
+                        <audio controls>
+
+                            <source
+                                src="media/admission-audio.mp3"
+                                type="audio/mpeg">
+
+                            Your browser does not support
+                            the audio element.
+
+                        </audio>
+
+                    </div>
+
+
+                    <!-- Video -->
+                    <div class="media-item">
+
+                        <h4>
+                            🎥 University Lecture
+                        </h4>
+
+                        <video
+                            controls
+                            poster="media/campus.jpg">
+
+                            <source
+                                src="media/university-lecture.mp4"
+                                type="video/mp4">
+
+                            Your browser does not support
+                            the video element.
+
+                        </video>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div>
+
+                <h3>
+                    🎓 KPR Institute of Engineering and Technology
+                </h3>
+
+                <p>
+                    Empowering students through quality education,
+                    innovation and excellence.
+                </p>
+
+            </div>
+
+            <div>
+
+                <p>
+                    © 2026 Student Admission Portal
+                </p>
+
+                <p>
+                    Web Technology Assignment
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Form Submission -->
+<script>
+
+    const form = document.querySelector(".admission-form");
+
+    form.addEventListener("submit", function (event) {
+
+        // Show successful submission notification
+        alert(
+            "Application submitted successfully!"
+        );
+
+        // Refresh the page after the notification is closed
+        setTimeout(function () {
+
+            window.location.reload();
+
+        }, 100);
+
+    });
+
+</script>
+
+</body>
+
+</html>
