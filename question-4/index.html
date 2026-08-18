@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Student Grade Calculator
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+
+        <section class="header">
+
+            <div class="header-content">
+
+                <p class="eyebrow">
+                    Web Technology Assignment · Question 4
+                </p>
+
+                <h1>
+                    Student Grade Calculator
+                </h1>
+
+                <p class="subtitle">
+                    Enter marks for five subjects and calculate
+                    the student's academic result.
+                </p>
+
+            </div>
+
+            <div class="header-icon">
+                %
+            </div>
+
+        </section>
+
+
+        <!-- Calculator -->
+
+        <section class="card">
+
+            <div class="section-title">
+
+                <div>
+                    <span class="mini-label">
+                        MARKS ENTRY
+                    </span>
+
+                    <h2>
+                        Subject Marks
+                    </h2>
+
+                    <p>
+                        Enter marks between 0 and 100.
+                    </p>
+                </div>
+
+                <div class="subject-count">
+                    5
+                    <small>
+                        Subjects
+                    </small>
+                </div>
+
+            </div>
+
+
+            <div class="inputs">
+
+                <label>
+
+                    <span>
+                        Subject 1
+                    </span>
+
+                    <input
+                        type="number"
+                        id="m1"
+                        min="0"
+                        max="100"
+                        placeholder="0 – 100">
+
+                </label>
+
+
+                <label>
+
+                    <span>
+                        Subject 2
+                    </span>
+
+                    <input
+                        type="number"
+                        id="m2"
+                        min="0"
+                        max="100"
+                        placeholder="0 – 100">
+
+                </label>
+
+
+                <label>
+
+                    <span>
+                        Subject 3
+                    </span>
+
+                    <input
+                        type="number"
+                        id="m3"
+                        min="0"
+                        max="100"
+                        placeholder="0 – 100">
+
+                </label>
+
+
+                <label>
+
+                    <span>
+                        Subject 4
+                    </span>
+
+                    <input
+                        type="number"
+                        id="m4"
+                        min="0"
+                        max="100"
+                        placeholder="0 – 100">
+
+                </label>
+
+
+                <label class="last-subject">
+
+                    <span>
+                        Subject 5
+                    </span>
+
+                    <input
+                        type="number"
+                        id="m5"
+                        min="0"
+                        max="100"
+                        placeholder="0 – 100">
+
+                </label>
+
+            </div>
+
+
+            <!-- Buttons -->
+
+            <div class="actions">
+
+                <button
+                    onclick="calculateGrade()">
+
+                    Calculate Result
+                    <span>→</span>
+
+                </button>
+
+
+                <button
+                    class="reset"
+                    onclick="resetCalculator()">
+
+                    Reset
+
+                </button>
+
+            </div>
+
+
+            <!-- Result -->
+
+            <div
+                id="result"
+                class="result hidden">
+
+                <div class="result-card">
+
+                    <span>
+                        TOTAL
+                    </span>
+
+                    <strong id="total">
+                        0
+                    </strong>
+
+                    <small>
+                        / 500
+                    </small>
+
+                </div>
+
+
+                <div class="result-card">
+
+                    <span>
+                        AVERAGE
+                    </span>
+
+                    <strong id="average">
+                        0
+                    </strong>
+
+                    <small>
+                        marks
+                    </small>
+
+                </div>
+
+
+                <div class="result-card">
+
+                    <span>
+                        GRADE
+                    </span>
+
+                    <strong id="grade">
+                        -
+                    </strong>
+
+                    <small>
+                        overall grade
+                    </small>
+
+                </div>
+
+
+                <div class="result-card status-card">
+
+                    <span>
+                        STATUS
+                    </span>
+
+                    <strong id="status">
+                        -
+                    </strong>
+
+                    <small>
+                        final result
+                    </small>
+
+                </div>
+
+            </div>
+
+
+            <div class="message-box">
+
+                <p id="message"></p>
+
+            </div>
+
+
+        </section>
+
+
+        <footer>
+            Web Technology Assignment · Question 4
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
